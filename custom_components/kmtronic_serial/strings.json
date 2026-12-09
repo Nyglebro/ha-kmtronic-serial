@@ -1,0 +1,7 @@
+{
+  "config": {
+    "step": {"user": {"title": "Connect an eight-channel relay board", "description": "Select or enter the persistent serial device path. Setup reads relay status.", "data": {"port": "Serial port"}}},
+    "error": {"cannot_connect": "Could not read eight binary states. Check the board model, port permissions and whether another process is using it.", "invalid_port": "Enter a device path under /dev/."},
+    "abort": {"already_configured": "This serial port is already configured."}
+  }
+}
